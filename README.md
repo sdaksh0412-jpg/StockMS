@@ -1,0 +1,2 @@
+# StockMS
+Stock management system 
